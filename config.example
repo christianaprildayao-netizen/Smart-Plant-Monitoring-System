@@ -1,0 +1,24 @@
+# Copy to a local non-committed config before flashing; never commit real secrets.
+DEVICE_ID="esp32-plant-01"
+PLANT_ID="plant-01"
+WIFI_SSID="YOUR_WIFI_SSID"
+WIFI_PASSWORD="YOUR_WIFI_PASSWORD"
+
+# Gmail SMTP (use a Google App Password, not your main password)
+SMTP_HOST="smtp.gmail.com"
+SMTP_PORT="587"
+SMTP_USER="your-test-account@gmail.com"
+SMTP_APP_PASSWORD="YOUR_GMAIL_APP_PASSWORD"
+ALERT_EMAIL_TO="recipient@example.com"
+
+# Telegram Bot API
+TELEGRAM_BOT_TOKEN="YOUR_TELEGRAM_BOT_TOKEN"
+TELEGRAM_CHAT_ID="YOUR_TELEGRAM_CHAT_ID"
+
+# WhatsApp API
+WHATSAPP_API_URL="YOUR_WHATSAPP_ENDPOINT"
+WHATSAPP_TOKEN="YOUR_WHATSAPP_TOKEN"
+WHATSAPP_TO="YOUR_TEST_RECIPIENT"
+
+# X API
+X_BEARER_OR_OAUTH_TOKEN="YOUR_X_TOKEN"
